@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zoonk/.github/main/profile/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zoonk/.github/main/profile/banner-light.png">
-  <img alt="Zoonk logo next to the text: Turn your goal into a daily learning plan." src="https://raw.githubusercontent.com/zoonk/.github/main/profile/banner-light.png">
-</picture>
+<img alt="Learn anything. Fork everything. Zu, Zoonk's green buddy, among a molecule, a triangle, sheet music and a balance." src="https://raw.githubusercontent.com/zoonk/.github/main/profile/banner.png">
 
 <p align="center">
   <a href="https://www.zoonk.com">zoonk.com</a>
@@ -10,9 +6,9 @@
 
 ## What We Do
 
-Tell Zoonk your goal in your own words: an exam, a new job, a move abroad, a class you're behind in, a business you want to grow. Zoonk plans every day until your date, with short lessons, practice and reviews shaped by that goal.
+Tell Zoonk what you want to learn in your own words: an exam, a language, a new job, or how light can be a wave and a particle at once. Your first lesson is ready in a few minutes, and a study plan follows it, a few short lessons at a time.
 
-Open the app and today's session is ready. Reviews come back right before you'd forget, mistakes come back as practice, and you can always see what's still missing for your goal.
+You learn by doing. You drag a triangle's corner, build a molecule or practice a call in Spanish before the real one. Stuck? Ask, and the answer is about what's on your screen. Got it wrong? It comes back until you get it right. Busy week? Nothing piles up.
 
 ## Why We're Building This
 
